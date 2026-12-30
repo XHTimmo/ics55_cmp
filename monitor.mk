@@ -1,8 +1,8 @@
 PYTHON ?= python3
 PHYS_PYTHON ?= $(COMMUNITY)/.venv/bin/python
-ANALOGLIB ?= ../ics55_ecos_analoglib
-CMP ?= ../ics55_ecos_cmp
-BGR ?= ../ics55_ecos_bgr
+ANALOGLIB ?= ../ics55_analoglib
+CMP ?= ../ics55_cmp
+BGR ?= ../ics55_bgr
 NGSPICE ?= ngspice
 XSCHEM ?= xschem
 IVERILOG ?= iverilog

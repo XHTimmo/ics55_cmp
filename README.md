@@ -1,6 +1,6 @@
 # ICS55 CMP · 可选迟滞比较器 · 0.1.0
 
-`ics55_cmp` 为 3.0–3.6 V 模拟域提供连续时间比较器。可单独实例化，或通过 [comparator.py](comparator.py) 将核心展开到另一个 AnalogLib 电路中。[八档 PVD](https://github.com/XHTimmo/ics55_ecos_pvd) 使用了后一种方式，并单独调整了正反馈强度。
+`ics55_cmp` 为 3.0–3.6 V 模拟域提供连续时间比较器。可单独实例化，或通过 [comparator.py](comparator.py) 将核心展开到另一个 AnalogLib 电路中。[八档 PVD](https://github.com/XHTimmo/ics55_pvd) 使用了后一种方式，并单独调整了正反馈强度。
 
 [SPICE](views/ics55_cmp.sp) · [Xschem 原理图](views/xschem/ics55_cmp.sch) · [符号](views/xschem/ics55_cmp.sym) · [综合黑盒](rtl/ics55_cmp.v) · [毫伏行为模型](rtl/ics55_cmp_mv.sv)
 
